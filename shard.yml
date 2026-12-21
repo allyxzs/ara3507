@@ -1,0 +1,10 @@
+name: ara3507
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Aperture & Depth of Field Storage Estimator — estimates cards and backups for aperture studies: gigabytes, per-card load and archive total (ARA 3507, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3507:
+    main: src/main.cr
